@@ -1,0 +1,82 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f6f9;
+    /* margin: 0; */
+  }
+  
+  #header-main {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+  }
+  
+  .my-name {
+    font-size: 22px;
+    font-weight: bold;
+    float: left;
+  }
+  
+  .menu {
+    float: right;
+    margin-top: 5px;
+  }
+  
+  .menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+  }
+  
+  .menu a:hover {
+    color: yellow;
+  }
+  
+  .clear-it {
+    clear: both;
+  }
+  
+  .intro {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 2px solid navy;
+  }
+  
+  .destinations {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .box {
+    background-color: white;
+    border: 1px solid gray;
+    width: 280px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    vertical-align: top;
+  }
+  
+  .box:hover {
+    background-color: lightblue;
+  }
+  
+  .travel-pic {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+    border-bottom: 1px solid gray;
+  }
+  
+  .bottom-foot {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    clear: both;
+  }
+  
+  .bottom-foot a {
+    color: lightblue;
+  }
