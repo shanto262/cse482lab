@@ -1,82 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Reset and Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 body {
-    font-family: sans-serif;
-    background-color: #f4f6f9;
-    /* margin: 0; */
-  }
-  
-  #header-main {
-    background-color: navy;
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Keeps footer at the bottom */
+}
+
+/* Header */
+#header-main {
+    background-color: #0f172a;
     color: white;
-    padding: 15px;
-  }
-  
-  .my-name {
-    font-size: 22px;
-    font-weight: bold;
-    float: left;
-  }
-  
-  .menu {
-    float: right;
-    margin-top: 5px;
-  }
-  
-  .menu a {
-    color: white;
+    padding: 1.25rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.my-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.menu {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.menu a {
+    color: #cbd5e1;
     text-decoration: none;
-    margin-right: 15px;
-  }
-  
-  .menu a:hover {
-    color: yellow;
-  }
-  
-  .clear-it {
-    clear: both;
-  }
-  
-  .intro {
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* Intro Section */
+.intro {
     background-color: white;
-    padding: 30px;
+    padding: 4rem 2rem;
     text-align: center;
-    border-bottom: 2px solid navy;
-  }
-  
-  .destinations {
-    text-align: center;
-    margin-top: 20px;
-  }
-  
-  .box {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.intro-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.intro h1, .intro h2 {
+    color: #0f172a;
+    margin-bottom: 1.25rem;
+    font-size: 2.25rem;
+}
+
+.intro p {
+    font-size: 1.125rem;
+    color: #475569;
+    margin-bottom: 1rem;
+}
+
+/* Destinations (Cards) */
+.destinations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.box {
     background-color: white;
-    border: 1px solid gray;
-    width: 280px;
-    display: inline-block;
-    margin: 10px;
-    padding: 10px;
-    vertical-align: top;
-  }
-  
-  .box:hover {
-    background-color: lightblue;
-  }
-  
-  .travel-pic {
+    border-radius: 12px;
+    width: 320px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.travel-pic {
     width: 100%;
-    height: 150px;
-    object-fit: cover; 
-    border-bottom: 1px solid gray;
-  }
-  
-  .bottom-foot {
-    background-color: #333;
-    color: white;
+    height: 200px;
+    object-fit: cover;
+}
+
+.box h3 {
+    padding: 1.5rem 1.5rem 0.5rem;
+    color: #0f172a;
+    font-size: 1.25rem;
+}
+
+.box p {
+    padding: 0 1.5rem 1.5rem;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+.bottom-foot {
+    background-color: #1e293b;
+    color: #94a3b8;
     text-align: center;
-    padding: 15px;
-    margin-top: 50px;
-    clear: both;
-  }
-  
-  .bottom-foot a {
-    color: lightblue;
-  }
+    padding: 2rem;
+    margin-top: auto; /* Pushes footer to the bottom of the page */
+}
+
+.bottom-foot p {
+    margin-bottom: 0.5rem;
+}
+
+.bottom-foot a {
+    color: #38bdf8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.bottom-foot a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
